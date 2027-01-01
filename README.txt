@@ -1,13 +1,25 @@
 SAM KHALAF — PERSONAL PAGE — samkhalaf.net
 ==========================================
-One-page static site, no build step. Same fonts and layout family as samkhalaf.org, copper accent.
+Bilingual static site, no build step. Latin type is the same family as samkhalaf.org / .com
+(Cormorant, Inter, JetBrains Mono); Arabic type is Reem Kufi (display) and Amiri (text).
+Ivory, lapis and gold, with an eight-pointed-star pattern (assets/pattern-star*.svg).
 
 FILES
-  index.html      the page: hello, the three sites, where, languages (with an Arabic paragraph),
-                  community (United Way, SAE International), school, photos, find me
-  404.html, sitemap.xml, robots.txt, site.webmanifest, og-image.png, favicons
-  _redirects (www -> apex), _headers (caching, security headers)
-  assets/  fonts (self-hosted), mark.svg, headshot (webp + full-size JPEG), on-site portrait (webp + JPEG)
+  index.html      English page: hero, the three sites, story, school, heritage (ahlan wa sahlan,
+                  Arabic paragraph, three proverbs), photo gallery + usage terms, community,
+                  languages, find me
+  ar.html         the same page in Arabic, right-to-left, served at /ar (hreflang-linked both ways)
+  404.html, sitemap.xml (with hreflang alternates), robots.txt, site.webmanifest,
+  og-image.png (English preview), og-image-ar.png (Arabic preview), favicons
+  _redirects (www -> apex, /ar.html -> /ar), _headers (caching, security headers)
+  assets/  fonts (Latin + Arabic, all open-licence, licences included), mark.svg, patterns,
+           photos: headshot, on-site portrait, site exterior, office portrait (webp + full JPEG)
+
+EDITING
+  Keep the two pages in step: a change to index.html usually needs the same change in ar.html.
+  Arabic text must stay inside elements with lang="ar" dir="rtl" (already in place) so the
+  fonts and direction apply. To add a photo: drop the file in assets/, add a <figure> to the
+  gallery in both pages, and an <image:image> entry to sitemap.xml.
 
 1. CONTACT EMAIL (already filled in)
    The page shows sam@samkhalaf.com. Set up forwarding for that address at GoDaddy (see the

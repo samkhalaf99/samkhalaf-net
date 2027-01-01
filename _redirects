@@ -1,3 +1,5 @@
 # Netlify redirects
 https://www.samkhalaf.net/*  https://samkhalaf.net/:splat  301!
 /index.html  /  301!
+/ar.html  /ar  301!
+/ar/  /ar  301!
