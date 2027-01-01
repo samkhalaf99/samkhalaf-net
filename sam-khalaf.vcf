@@ -1,0 +1,15 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Khalaf;Sam;;;
+FN:Sam Khalaf
+TITLE:SCADA & Controls Engineer
+EMAIL;TYPE=INTERNET,PREF:sam@samkhalaf.com
+URL:https://samkhalaf.net/
+URL;TYPE=Portfolio:https://samkhalaf.org/
+URL;TYPE=Company:https://samkhalaf.com/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/samkhalaf99
+ADR;TYPE=HOME:;;;Litchfield Park;AZ;;USA
+PHOTO;VALUE=URI:https://samkhalaf.net/assets/sam-khalaf-headshot-1600.jpg
+NOTE:Personal page samkhalaf.net · Arabic and English · سام خلف
+REV:2026-12-31T21:20:00-07:00
+END:VCARD

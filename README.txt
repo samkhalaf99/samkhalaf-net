@@ -5,9 +5,12 @@ Bilingual static site, no build step. Latin type is the same family as samkhalaf
 Ivory, lapis and gold, with an eight-pointed-star pattern (assets/pattern-star*.svg).
 
 FILES
-  index.html      English page: hero, the three sites, story, school, heritage (ahlan wa sahlan,
-                  Arabic paragraph, three proverbs), photo gallery + usage terms, community,
-                  languages, find me
+  index.html      English page: hero, numbers band, the three sites, story (with the Michigan-to-Arizona
+                  journey graphic), school, milestones timeline, heritage (ahlan wa sahlan, Arabic
+                  paragraph, three proverbs), off the clock, photo gallery + usage terms + album,
+                  community, languages, find me (with contact card + copy-email)
+  sam-khalaf.vcf  the contact card the "Save my contact card" button downloads (name, title, email,
+                  the three sites, LinkedIn, city). No phone number on purpose.
   ar.html         the same page in Arabic, right-to-left, served at /ar (hreflang-linked both ways)
   404.html, sitemap.xml (with hreflang alternates), robots.txt, site.webmanifest,
   og-image.png (English preview), og-image-ar.png (Arabic preview), favicons
