@@ -254,10 +254,12 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 .portraits .lead{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
 .portraits .lead a[data-view]{flex:1;min-height:0}
 .portraits .lead img{aspect-ratio:auto;height:100%}
+.outings{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}
+.outings img{aspect-ratio:4/3}
 .mixed{columns:3;column-gap:1.1rem}
 .mixed figure{break-inside:avoid;margin:0 0 1.1rem}
 @media(max-width:900px){.portraits{grid-template-columns:repeat(3,1fr)}.mixed{columns:2}}
-@media(max-width:560px){.portraits{grid-template-columns:repeat(2,1fr);gap:.75rem}.portraits .lead{grid-row:span 1;display:block}.portraits .lead a[data-view]{flex:none}.portraits .lead img{aspect-ratio:1;height:auto}.mixed{columns:1}}
+@media(max-width:560px){.outings{grid-template-columns:1fr}.portraits{grid-template-columns:repeat(2,1fr);gap:.75rem}.portraits .lead{grid-row:span 1;display:block}.portraits .lead a[data-view]{flex:none}.portraits .lead img{aspect-ratio:1;height:auto}.mixed{columns:1}}
 
 /* photo viewer (native <dialog>; the links still open the full-size JPEG without it) */
 .viewer{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;overflow:visible}
