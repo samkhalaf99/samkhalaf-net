@@ -14,12 +14,21 @@ FILES
   _redirects (www -> apex, /ar.html -> /ar), _headers (caching, security headers)
   assets/  fonts (Latin + Arabic, all open-licence, licences included), mark.svg, patterns,
            photos: headshot, on-site portrait, site exterior, office portrait (webp + full JPEG)
+  assets/album/  the album under the gallery: 6 more portraits and 10 photos from the degree and the
+           workbench. Each photo is a pair, NAME-800.webp (shown on the page) and NAME.jpg (full size:
+           opened by the photo viewer, listed in sitemap.xml and in each page's ImageObject data so
+           Google Images can pick it up). Location and camera metadata is stripped from every file.
 
 EDITING
   Keep the two pages in step: a change to index.html usually needs the same change in ar.html.
   Arabic text must stay inside elements with lang="ar" dir="rtl" (already in place) so the
-  fonts and direction apply. To add a photo: drop the file in assets/, add a <figure> to the
-  gallery in both pages, and an <image:image> entry to sitemap.xml.
+  fonts and direction apply. To add a photo to the press-kit gallery: drop the file in assets/, add a
+  <figure> to the gallery in both pages, and an <image:image> entry to sitemap.xml.
+  To add a photo to the album: export NAME-800.webp and NAME.jpg into assets/album/ (name it
+  sam-khalaf-what-it-shows), copy one <figure> in the "album portraits" or "album mixed" block of
+  both pages (file names, width/height, alt, the two caption spans), add an ImageObject to each
+  page's JSON-LD and an <image:image> entry under both URLs in sitemap.xml. The viewer picks up any
+  <a data-view> automatically.
 
 1. CONTACT EMAIL (already filled in)
    The page shows sam@samkhalaf.com. Set up forwarding for that address at GoDaddy (see the

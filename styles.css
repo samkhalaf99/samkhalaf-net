@@ -237,6 +237,41 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 @media(max-width:800px){.site-footer .top{grid-template-columns:1fr}}
 .center{text-align:center}
 
+/* album: more portraits, then benches and boards (under the press-kit gallery) */
+.album-head{margin:clamp(2.8rem,6vw,4.5rem) 0 1.4rem;max-width:46rem}
+.album-head h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.album-head p{color:var(--ink-3);margin:.6rem 0 0}
+.album figure{margin:0}
+.album a[data-view],.gallery a[data-view]{display:block;border-radius:var(--r-m);overflow:hidden;background:var(--bg-3);box-shadow:var(--shadow-m);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.album a[data-view]:hover,.gallery a[data-view]:hover{transform:translateY(-3px);box-shadow:var(--shadow-l)}
+.album img,.gallery a[data-view] img{box-shadow:none;border-radius:0}
+.album img{width:100%;height:auto;object-fit:cover}
+.album figcaption{font-size:.84rem;line-height:1.45;color:var(--ink-3);margin-top:.55rem}
+.album figcaption .kufi{display:block;font-family:var(--naskh);font-size:1rem;color:var(--lapis);margin-top:.15rem;text-align:start}
+[dir=rtl] .album figcaption .kufi{font-family:var(--serif);font-style:italic;font-size:1rem}
+.portraits{display:grid;grid-template-columns:repeat(5,1fr);gap:1.1rem}
+.portraits img{aspect-ratio:4/5}
+.portraits .lead{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column}
+.portraits .lead a[data-view]{flex:1;min-height:0}
+.portraits .lead img{aspect-ratio:auto;height:100%}
+.mixed{columns:3;column-gap:1.1rem}
+.mixed figure{break-inside:avoid;margin:0 0 1.1rem}
+@media(max-width:900px){.portraits{grid-template-columns:repeat(3,1fr)}.mixed{columns:2}}
+@media(max-width:560px){.portraits{grid-template-columns:repeat(2,1fr);gap:.75rem}.portraits .lead{grid-row:span 1;display:block}.portraits .lead a[data-view]{flex:none}.portraits .lead img{aspect-ratio:1;height:auto}.mixed{columns:1}}
+
+/* photo viewer (native <dialog>; the links still open the full-size JPEG without it) */
+.viewer{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;overflow:visible}
+.viewer::backdrop{background:rgba(17,29,61,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.viewer figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:.7rem}
+.viewer img{max-width:min(96vw,1200px);max-height:84vh;width:auto;height:auto;border-radius:12px;box-shadow:var(--shadow-l);background:#000}
+.viewer figcaption{color:rgba(255,255,255,.85);font-size:.95rem;text-align:center;max-width:60ch}
+.viewer button{position:fixed;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:1px solid rgba(201,169,106,.6);background:rgba(17,29,61,.7);color:#fff;font:400 1.7rem/1 var(--serif);cursor:pointer;z-index:2}
+.viewer button:hover{background:var(--gold);color:var(--lapis-deep)}
+.viewer .v-prev{inset-inline-start:14px}
+.viewer .v-next{inset-inline-end:14px}
+.viewer .v-close{top:14px;inset-inline-end:14px;transform:none;font-size:1.4rem}
+@media(max-width:600px){.viewer button{width:40px;height:40px}.viewer img{max-height:76vh}}
+
 /* ---------- Arabic page (dir=rtl) ---------- */
 [dir=rtl] body,[dir=rtl]{font-family:var(--naskh)}
 [dir=rtl] body{font-size:1.2rem;line-height:1.95}
