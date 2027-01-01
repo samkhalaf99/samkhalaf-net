@@ -246,6 +246,13 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 /* album: the off-the-clock photos */
 .offclock{background:var(--bg-2)}
 .album figure{margin:0}
+/* justified rows: each figure's width is proportional to its aspect ratio (--ar), so every row shares one height */
+.justified{--h:250px;display:flex;flex-wrap:wrap;gap:1rem .9rem}
+.justified figure{flex:var(--ar) 1 calc(var(--ar) * var(--h));min-width:0}
+.justified::after{content:"";flex:999 1 0}
+.justified img{width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover}
+@media(max-width:900px){.justified{--h:180px}}
+@media(max-width:560px){.justified{--h:125px;gap:.9rem .6rem}.album a[data-view]{border-radius:12px}.album figcaption{font-size:.78rem;margin-top:.4rem}.album figcaption .kufi{font-size:.9rem}}
 .album a[data-view]{display:block;border-radius:var(--r-m);overflow:hidden;background:var(--bg-3);box-shadow:var(--shadow-m);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
 .album a[data-view]:hover{transform:translateY(-3px);box-shadow:var(--shadow-l)}
 .album img{box-shadow:none;border-radius:0}
@@ -253,10 +260,6 @@ section{padding:clamp(3.5rem,8vw,6.5rem) 0;position:relative}
 .album figcaption{font-size:.84rem;line-height:1.45;color:var(--ink-3);margin-top:.55rem}
 .album figcaption .kufi{display:block;font-family:var(--naskh);font-size:1rem;color:var(--lapis);margin-top:.15rem;text-align:start}
 [dir=rtl] .album figcaption .kufi{font-family:var(--serif);font-style:italic;font-size:1rem}
-.mixed{columns:3;column-gap:1.1rem}
-.mixed figure{break-inside:avoid;margin:0 0 1.1rem}
-@media(max-width:900px){.mixed{columns:2}}
-@media(max-width:560px){.mixed{columns:1}}
 
 /* photo viewer (native <dialog>; the links still open the full-size JPEG without it) */
 .viewer{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;overflow:visible}

@@ -25,6 +25,8 @@ FILES
            Google Images can pick it up). Location and camera metadata is stripped from every file.
 
 EDITING
+  styles.css is linked as /styles.css?v=DATE in both pages and cached for a day. After any CSS change,
+  bump the ?v= value in index.html and ar.html so phones that cached the old file pick up the new one.
   Keep the two pages in step: a change to index.html usually needs the same change in ar.html.
   Arabic text must stay inside elements with lang="ar" dir="rtl" (already in place) so the
   fonts and direction apply. To add a photo to the press-kit gallery: drop the file in assets/, add a
